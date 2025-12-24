@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjay M | Aspiring Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Sanjay M, an Aspiring Software Developer specializing in AI/ML, DevOps, and Cybersecurity.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="counter">0</div>
+            <div class="loader-line"></div>
+            <div class="loader-text">SANJAY<span class="highlight">.M</span></div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">SANJAY<span class="highlight">.M</span></a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link btn-primary">Contact Me</a>
+            </div>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="blob-cont">
+                <div class="blob blob-1"></div>
+                <div class="blob blob-2"></div>
+                <div class="blob blob-3"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-text" data-aos>
+                    <span class="greeting">Hello, I'm</span>
+                    <h1 class="name">Sanjay M</h1>
+                    <h2 class="role reveal-text">ASPIRING SOFTWARE DEVELOPER</h2>
+                    <p class="bio reveal-text-delay">A Computer Science student skilled in Java, Python, with hands-on
+                        experience building real-world full stack applications. Strong in soft skills like team
+                        management, team leadership, with a passion for engineering scalable software solutions.</p>
+                    <div class="cta-group">
+                        <a href="#projects" class="btn btn-primary">View Work</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/sanjay1601" target="_blank" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="mailto:sanjaym.cs24@bitsathy.ac.in" aria-label="Email"><i
+                                class="fas fa-envelope"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="tech-sphere">
+                        <div class="ring ring-1"></div>
+                        <div class="ring ring-2"></div>
+                        <div class="ring ring-3"></div>
+                        <div class="core-glow"></div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header" data-aos>
+                    <span class="subtitle">Who I Am</span>
+                    <h2 class="title">About Me</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text glass" data-aos>
+                        <p>I am a <strong>Computer Science student</strong> at Bannari Amman Institute of Technology
+                            with a CGPA of 7.35. I have a passion for engineering scalable software solutions and
+                            possess hands-on experience in building real-world full-stack applications.</p>
+                        <p class="mt-2">Beyond code, I define myself by strong soft skills like
+                            <strong>Leadership</strong> and <strong>Team Management</strong>. I thrive in collaborative
+                            environments and solve complex problems with innovative solutions.
+                        </p>
+
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fas fa-graduation-cap"></i></div>
+                                <div>
+                                    <h4>Education</h4>
+                                    <p>B.E. Information Technology</p>
+                                    <span class="year">2024-2028</span>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fas fa-language"></i></div>
+                                <div>
+                                    <h4>Languages</h4>
+                                    <p>English, Tamil</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="fas fa-gamepad"></i></div>
+                                <div>
+                                    <h4>Hobbies</h4>
+                                    <p>Football, Music, Stories</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-visual" data-aos>
+                        <div class="code-card">
+                            <div class="code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="code-content">
+                                <pre>
+<span class="keyword">const</span> <span class="var">sanjay</span> = {
+    <span class="property">role</span>: <span class="string">"full_stack_dev"</span>,
+    <span class="property">skills</span>: [<span class="string">"Java"</span>, <span class="string">"Python"</span>, <span class="string">"AI/ML"</span>],
+    <span class="property">hardWorker</span>: <span class="keyword">true</span>,
+    <span class="property">problemSolver</span>: <span class="keyword">true</span>,
+    <span class="function">hire</span>: <span class="keyword">function</span>() {
+        <span class="keyword">return</span> <span class="string">"Ready to work!"</span>;
+    }
+};
+                                </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header" data-aos>
+                    <span class="subtitle">My Arsenal</span>
+                    <h2 class="title">Technical Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-category glass" data-aos>
+                        <h3><i class="fas fa-code"></i> Languages</h3>
+                        <div class="skill-tags">
+                            <span>Java</span>
+                            <span>Python</span>
+                            <span>C</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass" data-aos>
+                        <h3><i class="fas fa-laptop-code"></i> Development</h3>
+                        <div class="skill-tags">
+                            <span>HTML/CSS</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Flask</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="skill-category glass" data-aos>
+                        <h3><i class="fas fa-network-wired"></i> Domains</h3>
+                        <div class="skill-tags">
+                            <span>AI/ML Engineering</span>
+                            <span>DevOps</span>
+                            <span>Cybersecurity</span>
+                            <span>Networking & Linux</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header" data-aos>
+                    <span class="subtitle">What I've Built</span>
+                    <h2 class="title">Featured Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass" data-aos>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>Full Stack</span>
+                            </div>
+                            <h3>AI-Powered Learning Platform for Deaf & Mute</h3>
+                            <p class="project-desc">Inclusive AI platform using Indian Sign Language (ISL). Features
+                                text-to-sign, speech-to-sign, 3D avatars, and real-time chat. Won 3rd Place at National
+                                Level Hackathon.</p>
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>TensorFlow</span>
+                                <span>Three.js</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card glass" data-aos>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span>AI Bot</span>
+                                <span>Career Guidance</span>
+                            </div>
+                            <h3>CareerBot – AI Career Guidance</h3>
+                            <p class="project-desc">AI-powered chatbot guiding students on career options based on
+                                interests and marks. Features course exploration and personalized recommendations.</p>
+                            <div class="tech-stack">
+                                <span>Flask</span>
+                                <span>OpenAI API</span>
+                                <span>MongoDB</span>
+                                <span>JS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header" data-aos>
+                    <span class="subtitle">Recognition</span>
+                    <h2 class="title">Certifications & Achievements</h2>
+                </div>
+
+                <div class="achievements-container">
+                    <div class="achievements-list glass" data-aos>
+                        <div class="achievement-item">
+                            <i class="fas fa-trophy"></i>
+                            <span>Winner of BIT Hackathon 2025</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-award"></i>
+                            <span>3rd Place – National Hackathon (AI Platform)</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-certificate"></i>
+                            <span>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-certificate"></i>
+                            <span>Microsoft Azure Fundamentals Certification</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-medal"></i>
+                            <span>Agentblazer Champion badge in Trailblazer</span>
+                        </div>
+                    </div>
+
+                    <div class="achievements-gallery" data-aos>
+                        <div class="gallery-item">
+                            <img src="images/bit-hackathon.png" alt="BIT Hackathon Winner">
+                            <div class="overlay">
+                                <span>BIT Hackathon Winner</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/national-hackathon.png" alt="National Hackathon 3rd Place">
+                            <div class="overlay">
+                                <span>National Hackathon 3rd Place</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header" data-aos>
+                    <span class="subtitle">Connect</span>
+                    <h2 class="title">Get In Touch</h2>
+                </div>
+                <div class="contact-grid glass-grid" data-aos>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>+91 6382690803</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>sanjaym.cs24@bitsathy.ac.in</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Address</h3>
+                        <p>183, Sabari Gardens,<br>Kumaram, Madurai</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
